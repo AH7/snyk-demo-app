@@ -17,6 +17,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "4.x.x"
+    "express": "5.1.0"
   }
 }
